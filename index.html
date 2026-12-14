@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rishul Bhuvanagiri</title>
+  <meta name="description" content="Rishul Bhuvanagiri: CS student at Texas A&M building software products at the intersection of computer vision, sports and AR." />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="preload" href="assets/fonts/sentient-500.woff2" as="font" type="font/woff2" crossorigin />
+  <script>
+    (function () {
+      var d = document.documentElement, t = null;
+      try { t = localStorage.getItem("theme"); } catch (e) {}
+      if (t !== "light" && t !== "dark") {
+        t = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      }
+      d.setAttribute("data-theme", t);
+      d.classList.add("js");
+      var seen = false;
+      try { seen = !!sessionStorage.getItem("intro"); sessionStorage.setItem("intro", "1"); } catch (e) {}
+      if (!seen && !matchMedia("(prefers-reduced-motion: reduce)").matches) d.classList.add("intro");
+    })();
+  </script>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+
+  <div id="intro" aria-hidden="true"><canvas></canvas></div>
+
+  <header class="top">
+    <div class="bar">
+      <a class="mark" href="#top">
+        <svg class="ball" viewBox="0 0 32 32" aria-hidden="true">
+          <circle cx="16" cy="16" r="15" />
+          <path d="M5 6c6 4 6 16 0 20M27 6c-6 4-6 16 0 20" />
+        </svg>
+        <span>Rishul Bhuvanagiri</span>
+      </a>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+        <button id="theme" type="button" aria-label="Toggle light and dark theme"></button>
+      </nav>
+    </div>
+    <div class="progress" aria-hidden="true">
+      <span class="fill"></span>
+      <svg class="ball pball" viewBox="0 0 32 32">
+        <circle cx="16" cy="16" r="15" />
+        <path d="M5 6c6 4 6 16 0 20M27 6c-6 4-6 16 0 20" />
+      </svg>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ================= HERO ================= -->
+    <section class="hero" id="top">
+      <div class="court-wrap" aria-hidden="true">
+        <svg class="court" viewBox="0 0 360 780" preserveAspectRatio="xMidYMax meet">
+          <rect class="draw" style="--k:0" x="2" y="2" width="356" height="776" pathLength="1" />
+          <path class="draw" style="--k:1" d="M45 2V778M315 2V778" pathLength="1" />
+          <path class="draw" style="--k:2" d="M45 180H315M45 600H315" pathLength="1" />
+          <path class="draw" style="--k:3" d="M180 180V600" pathLength="1" />
+          <path class="draw" style="--k:3" d="M180 2V18M180 762V778" pathLength="1" />
+          <path class="draw net" style="--k:4" d="M-14 390H374" pathLength="1" />
+        </svg>
+      </div>
+
+      <div class="hero-inner">
+        <p class="eyebrow hero-anim"><span class="dot"></span>Computer Science · Texas A&amp;M</p>
+        <h1 class="name" aria-label="Rishul Bhuvanagiri">
+          <span class="line" data-split>Rishul</span>
+          <span class="line" data-split>Bhuvanagiri</span>
+        </h1>
+        <p class="sub hero-anim">Building software products at the intersection of computer vision, sports and AR.</p>
+        <div class="hero-links hero-anim">
+          <a class="pill solid-pill" href="mailto:rishbhu@tamu.edu">Say hello <span>→</span></a>
+          <a class="pill" href="https://github.com/rishbhu" target="_blank" rel="noopener">GitHub <span>↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= ABOUT ================= -->
+    <section id="about" class="wrap">
+      <p class="label rv"><b>01</b> About</p>
+
+      <div class="about-cols">
+        <p class="rv">
+          I'm a CS student at Texas A&amp;M. Away from the keyboard I'm a big
+          <span class="fed">Roger Federer</span> fan (that one-handed backhand never gets old)
+          and a <span class="ferrari">Ferrari</span> F1 fan.
+        </p>
+
+        <div class="stack rv">
+          <div class="group">
+            <h3>Languages</h3>
+            <ul class="chips"><li>Java</li><li>JavaScript</li><li>TypeScript</li><li>Python</li><li>C++</li><li>SQL</li></ul>
+          </div>
+          <div class="group">
+            <h3>Frameworks</h3>
+            <ul class="chips"><li>React</li><li>Express.js</li><li>Pandas</li><li>NumPy</li><li>TailwindCSS</li></ul>
+          </div>
+          <div class="group">
+            <h3>Tools</h3>
+            <ul class="chips"><li>Git</li><li>Google Cloud</li><li>AWS</li><li>Firebase</li><li>Docker</li><li>Xcode</li></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= EXPERIENCE ================= -->
+    <section id="experience" class="wrap">
+      <p class="label rv"><b>02</b> Experience</p>
+
+      <ol class="tower">
+
+        <li class="row rv-left" style="--team:#3b8f2a">
+          <div class="row-head">
+            <span class="pos">01</span>
+            <span class="team"></span>
+            <img class="logo" src="assets/fidelity.png" alt="" />
+            <span class="who"><strong>Fidelity Investments</strong><em>Incoming Software Engineer Intern · Westlake, TX</em></span>
+            <span class="time">Jun – Aug 2027</span>
+            <span class="toggle-slot"></span>
+          </div>
+        </li>
+
+        <li class="row rv-left open" style="--team:#1e6fb5">
+          <div class="row-head">
+            <span class="pos">02</span>
+            <span class="team"></span>
+            <img class="logo" src="assets/arion.png" alt="" />
+            <span class="who"><strong><a href="https://www.arionblue.com/" target="_blank" rel="noopener">Arion</a></strong><em>Software Engineer Intern · Houston, TX</em></span>
+            <span class="time">May – Aug 2026</span>
+            <button class="toggle" type="button" aria-expanded="true" aria-label="Toggle Arion details"></button>
+          </div>
+          <div class="row-body"><div class="inner">
+            <ul>
+              <li>Built an end-to-end RFP-to-proposal intake tool that extracts project details, contacts and deliverables from RFP PDFs and maps each deliverable to the company's WBS taxonomy, cutting proposal drafting time by 90%.</li>
+              <li>Engineered an OData/API write path with Playwright-based session authentication, duplicate detection and full audit logging, with dry-run previews before any record is submitted to production.</li>
+            </ul>
+          </div></div>
+        </li>
+
+        <li class="row rv-left" style="--team:#f59e0b">
+          <div class="row-head">
+            <span class="pos">03</span>
+            <span class="team"></span>
+            <img class="logo" src="assets/solar-car.svg" alt="" />
+            <span class="who"><strong>Texas A&amp;M Solar Car Racing Team</strong><em>Software Engineer · College Station, TX</em></span>
+            <span class="time"></span>
+            <button class="toggle" type="button" aria-expanded="false" aria-label="Toggle Solar Car Racing Team details"></button>
+          </div>
+          <div class="row-body"><div class="inner">
+            <ul>
+              <li>Redesigning the team's member dashboard and recruitment process.</li>
+            </ul>
+          </div></div>
+        </li>
+
+        <li class="row rv-left" style="--team:#8a8f8c">
+          <div class="row-head">
+            <span class="pos">04</span>
+            <span class="team"></span>
+            <img class="logo" src="assets/formeon.png" alt="" />
+            <span class="who"><strong><a href="https://www.formeon.org/" target="_blank" rel="noopener">Formeon</a></strong><em>Co-Founder · College Station, TX</em></span>
+            <span class="time">Feb – May 2026</span>
+            <button class="toggle" type="button" aria-expanded="false" aria-label="Toggle Formeon details"></button>
+          </div>
+          <div class="row-body"><div class="inner">
+            <ul>
+              <li>Built an AI decision intelligence platform for product teams and grew it to a four-figure annual run rate with 3 startups onboarded. Backed by Founders Inc. and <a class="ulink" href="https://www.lvlup.vc/portfolio-company-database/formeon" target="_blank" rel="noopener">LvlUp Ventures</a>.</li>
+              <li>Architected the core RAG and integration layer in a cross-platform Electron app that pulls context from Slack, Jira, Linear, Notion, Google Workspace and Confluence to surface decision history and trigger proactive Slack alerts.</li>
+            </ul>
+          </div></div>
+        </li>
+
+        <li class="row rv-left" style="--team:#9b8cff">
+          <div class="row-head">
+            <span class="pos">05</span>
+            <span class="team"></span>
+            <img class="logo" src="assets/critica.png" alt="" />
+            <span class="who"><strong><a href="https://www.trycritica.com/" target="_blank" rel="noopener">Critica Technologies</a></strong><em>Software Engineer Intern · San Francisco, CA</em></span>
+            <span class="time">Apr – Jun 2025</span>
+            <button class="toggle" type="button" aria-expanded="false" aria-label="Toggle Critica details"></button>
+          </div>
+          <div class="row-body"><div class="inner">
+            <ul>
+              <li>Worked at a pre-seed B2B SaaS startup backed by Afore Capital.</li>
+              <li>Developed AI agents and integrated them with enterprises including Domino's, Banco Santander and IKEA.</li>
+            </ul>
+          </div></div>
+        </li>
+
+        <li class="row rv-left" style="--team:#3fc3a6">
+          <div class="row-head">
+            <span class="pos">06</span>
+            <span class="team"></span>
+            <img class="logo" src="assets/cml.png" alt="" />
+            <span class="who"><strong><a href="https://www.computationalmedialab.com/" target="_blank" rel="noopener">Computational Media Lab</a></strong><em>Research Assistant · UT Austin</em></span>
+            <span class="time">Dec 2023 – Aug 2025</span>
+            <button class="toggle" type="button" aria-expanded="false" aria-label="Toggle Computational Media Lab details"></button>
+          </div>
+          <div class="row-body"><div class="inner">
+            <ul>
+              <li>Co-authored and published an <a class="ulink" href="https://arxiv.org/pdf/2505.20584" target="_blank" rel="noopener">mpox research paper</a> and built a dashboard analyzing social media discourse around mpox, supporting public health research.</li>
+            </ul>
+          </div></div>
+        </li>
+
+      </ol>
+    </section>
+
+    <!-- ================= PROJECTS ================= -->
+    <section id="projects" class="wrap">
+      <p class="label rv"><b>03</b> Projects</p>
+
+      <div class="cards-col">
+          <article class="pcard">
+            <div class="pimg">
+              <img src="assets/wishworld.png" alt="" loading="lazy" draggable="false" />
+              <div class="badges"><span class="badge">Best Use of Nemotron</span></div>
+            </div>
+            <div class="pbody">
+              <p class="pevent">tidalBYTE '26</p>
+              <h3><a class="stretch" href="https://devpost.com/software/wishworld" target="_blank" rel="noopener">WishWorld <span class="arr">↗</span></a></h3>
+              <p class="pdesc">AI-powered VR world for hospitalized kids. Wishes become 3D objects, scanned toys become companions and game pieces, and families connect from their phones.</p>
+            </div>
+          </article>
+
+          <article class="pcard">
+            <div class="pimg">
+              <img src="assets/beta.jpg" alt="" loading="lazy" draggable="false" />
+            </div>
+            <div class="pbody">
+              <p class="pevent">HackTX 2026</p>
+              <h3><a class="stretch" href="https://devpost.com/software/beta-7micdj" target="_blank" rel="noopener">beta <span class="arr">↗</span></a></h3>
+              <p class="pdesc">Upload your climbing wall, film your climb and get coaching tied to every hold, then watch the route climbed in VR before you try it.</p>
+            </div>
+          </article>
+
+          <article class="pcard">
+            <div class="pimg">
+              <img src="assets/immersa.png" alt="" loading="lazy" draggable="false" />
+              <div class="badges"><span class="badge">2nd Overall</span></div>
+            </div>
+            <div class="pbody">
+              <p class="pevent">Build4Good 2026</p>
+              <h3><a class="stretch" href="https://devpost.com/software/immersa" target="_blank" rel="noopener">Immersa <span class="arr">↗</span></a></h3>
+              <p class="pdesc">Immersive, AI-guided learning platform where students see, hear and interact with lessons live alongside a speaking AI instructor.</p>
+            </div>
+          </article>
+
+          <article class="pcard">
+            <div class="pimg">
+              <img src="assets/pocketplay.png" alt="" loading="lazy" draggable="false" />
+              <div class="badges"><span class="badge">Best Beginner Hack</span><span class="badge alt">3rd · NorthMark Compute &amp; Cloud</span></div>
+            </div>
+            <div class="pbody">
+              <p class="pevent">TAMUHack 26</p>
+              <h3><a class="stretch" href="https://devpost.com/software/pocketplay" target="_blank" rel="noopener">PocketPlay <span class="arr">↗</span></a></h3>
+              <p class="pdesc">NFL play simulation platform that leverages machine learning and large-scale Monte Carlo simulation to predict the most effective offensive and defensive strategies.</p>
+            </div>
+          </article>
+
+          <article class="pcard">
+            <div class="pimg">
+              <img src="assets/echo-cane.png" alt="" loading="lazy" draggable="false" />
+              <div class="badges"><span class="badge">1st Place</span></div>
+            </div>
+            <div class="pbody">
+              <p class="pevent">FBISD Engineering Competition</p>
+              <h3><a class="stretch" href="https://www.fortbendisd.gov/our-district/around-the-bend/details/~board/around-the-bend/post/elkins-high-students-win-research-and-design-competition-with-innovative-walking-cane-234005-365947" target="_blank" rel="noopener">Echo Cane <span class="arr">↗</span></a></h3>
+              <p class="pdesc">First team in school history (30+ years) to win 1st at a district engineering competition. A smart navigation-assisting cane for people with visual impairments, using ultrasonic sensors and haptic feedback to detect obstacles and guide users safely.</p>
+            </div>
+          </article>
+
+          <article class="pcard">
+            <div class="pimg">
+              <img src="assets/southwest.svg" alt="" loading="lazy" draggable="false" />
+              <div class="badges"><span class="badge">1st Place</span></div>
+            </div>
+            <div class="pbody">
+              <p class="pevent">Aggie Data Science Club</p>
+              <h3>Southwest Baggage Revenue Model</h3>
+              <p class="pdesc">24-month revenue forecasts built on 10+ datasets, improving predictive accuracy by 18%. First place out of 30+ students.</p>
+            </div>
+          </article>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT ================= -->
+    <section id="contact" class="wrap contact">
+      <p class="label rv"><b>04</b> Contact</p>
+      <a class="mail rv" href="mailto:rishbhu@tamu.edu"><span>rishbhu@tamu.edu</span><i>→</i></a>
+      <p class="contact-links rv">
+        <a class="ulink" href="https://github.com/rishbhu" target="_blank" rel="noopener">GitHub ↗</a>
+      </p>
+    </section>
+
+  </main>
+
+  <footer class="wrap foot">
+    <span>© Rishul Bhuvanagiri</span>
+    <a class="ulink" href="#top">Back to top ↑</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

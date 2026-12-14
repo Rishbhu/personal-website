@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 333 222" width="333" height="222">
+  <rect width="333" height="222" fill="#2c3f9e"/>
+  <g stroke="#ffffff" stroke-opacity=".12">
+    <path d="M28 52H305M28 92H305M28 132H305M28 172H305"/>
+  </g>
+  <path d="M28 160C60 150 78 118 106 124S150 150 178 108 226 88 250 70" fill="none" stroke="#ffbf27" stroke-width="4" stroke-linecap="round"/>
+  <path d="M250 70C268 58 286 52 305 44" fill="none" stroke="#ffbf27" stroke-width="4" stroke-linecap="round" stroke-dasharray="2 9"/>
+  <circle cx="250" cy="70" r="6" fill="#e30e30"/>
+  <text x="28" y="204" font-family="Arial, sans-serif" font-size="12" fill="#ffffff" fill-opacity=".75" letter-spacing="1.5">24-MONTH FORECAST</text>
+</svg>
